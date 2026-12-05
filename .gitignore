@@ -1,0 +1,8 @@
+.pio
+build
+.dart_tool
+.gradle
+.idea
+.env
+secrets.h
+google-services.json
